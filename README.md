@@ -1,2 +1,8 @@
-# cybersecurity-case-studies
-My daily cybersecurity case studies and learning notes as a beginner.
+# Cybersecurity Case Studies
+
+I am a beginner learning cybersecurity. Here I study real cyber incidents and write what I learn in my own words.
+
+## Case studies
+| Day | Topic | Link |
+|---|---|---|
+| 1 | Ransomware: Omaha and Douglas County | [Read](day-01-ransomware-omaha.md) |
