@@ -5,6 +5,6 @@ I am a beginner learning cybersecurity. Here I study real cyber incidents and wr
 ## Case studies
 | Day | Topic | Link |
 |---|---|---|
-| 1 | Ransomware: Omaha and Douglas County | [Read](day-01-ransomware-omaha.md) |
-| 2 | Phishing: Aura | [Read](day-02-phishing-aura.md) |
-| 3 | Malware: Yodeck | [Read](day-03-malware-yodeck.md) |
+| 1 | Ransomware: Omaha and Douglas County | [Read](Day-01-ransomware-omaha.md) |
+| 2 | Phishing: Aura | [Read](Day-02-Phishing-aura.md) |
+| 3 | Malware: Yodeck | [Read](Day-03-malware-yodeck.md) |
