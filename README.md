@@ -12,6 +12,7 @@ Hi! I am a beginner learning cybersecurity and threat analysis. In this reposito
 | 4 | Deloitte | Data Breach | Sensitive data needs limited access and monitoring | [Read](Day-04-data-breach-deloitte.md) |
 | 5 | National Australia Bank | DDoS | Traffic floods can disrupt services without stealing data | [Read](Day-05-ddos-nab.md) |
 
+
 ## Key Concepts & Skills Covered
 
 - **Threat Analysis:** Ransomware, Phishing, Malware, Cryptojacking, Data Breaches and DDoS
