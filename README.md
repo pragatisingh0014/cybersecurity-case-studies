@@ -11,7 +11,7 @@ Hi! I am a beginner learning cybersecurity and threat analysis. In this reposito
 | 3 | Yodeck | Malware & Cryptojacking | Watching for high CPU usage and strange connections | [Read](Day-03-malware-yodeck.md) |
 | 4 | Deloitte | Data Breach | Sensitive data needs limited access and monitoring | [Read](Day-04-data-breach-deloitte.md) |
 | 5 | National Australia Bank | DDoS | Traffic floods can disrupt services without stealing data | [Read](Day-05-ddos-nab.md) |
-
+| 6 | Domino's | Password Attack | Reusing passwords puts accounts at risk | [Read](Day-06-password-attack-dominos.md) |
 
 ## Key Concepts & Skills Covered
 
